@@ -1,0 +1,42 @@
+body{
+  margin:0;
+  height: 100vh;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial,  sans-serif; 
+  background:#f3f4f6;
+}
+
+.container{
+  display:flex;
+  flex-direction:column;
+  gap: 10px;
+ 
+}
+.alert{
+  display:flex;
+  align-items:center;
+  padding: 10px;
+  width: 400px;
+  background:white;
+  border-radius:12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.icon{
+  padding:15px ;
+  margin-left:8px ;
+  border-radius: 8px;
+  color:white;
+  font-size:20px;
+}
+
+.content{
+  padding: 10px 15px;
+  
+}
+.content P{
+  margin:5px 0 0;
+  color:#555;
+}
